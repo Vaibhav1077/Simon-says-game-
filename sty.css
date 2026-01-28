@@ -1,0 +1,84 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    margin-top: 30px;
+    font-size: 40px;
+}
+
+h2 {
+    margin: 15px 0 40px;
+    font-size: 22px;
+}
+
+.btn-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;              /* distance between rows */
+}
+
+.line-one,
+.line-two {
+    display: flex;
+    gap: 40px;              /* distance between buttons */
+}
+
+/* BIGGER BUTTONS */
+.btn {
+    height: 240px;
+    width: 240px;
+    border-radius: 25%;
+    border: 12px solid black;
+    font-size: 40px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.red {
+    background-color: #eb5353;   
+}
+
+.yellow {
+    background-color: #dcc129;  
+}
+
+.green {
+    background-color: #428535;  
+}
+
+.purple {
+    background-color: #9882d6; 
+}
+
+  .flash {
+    background-color: white;
+  }
+  .userflash {
+    background-color: rgb(1, 1, 31);
+  }
+body {
+    min-height: 100vh;
+    text-align: center;
+    font-family: Arial, sans-serif;
+
+    
+    background-image: url("mountain.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+body.wrong {
+    background-color: red;
+    background-blend-mode: multiply;
+}
